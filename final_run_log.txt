@@ -1,0 +1,101 @@
+
+CHECK                                                   regenerated   in paper  status
+--------------------------------------------------------------------------------------------
+fixed per-request energy F (J)                              68.7426    68.7400  ok
+e_prefill at phi=0 (J/token)                                 0.0168     0.0168  ok
+e_decode (J/token)                                           0.5857     0.5857  ok
+decode:prefill per-token ratio                              34.9009    34.9000  ok
+KV state per sequence at 4K (MB)                           134.2177   134.2000  ok
+B1 only, ReAct(12) at OP-A (kJ)                              2.0767     2.0800  ok
+B1+B2 (kJ)                                                   3.5200     3.5200  ok
+B1+B2+B3 (kJ)                                                3.9265     3.9300  ok
+B1-B5 (kJ)                                                   4.5414     4.5400  ok
+boundary ladder widest/narrowest                             2.1869     2.1900  ok
+OP-A ReAct(12) energy (kJ)                                   4.5414     4.5400  ok
+OP-A ReAct(12) multiple of single turn                      12.1343    12.1000  ok
+OP-A ReAct(12) decode share (%)                             38.6928    38.7000  ok
+OP-A ReAct(12) prefill share (%)                             7.0344     7.0000  ok
+OP-A ReAct(12) idle share (%)                                8.9509     9.0000  ok
+OP-A ReAct(12) agent-specific C2+C5 (%)                     15.9853    16.0000  ok
+OP-B ReAct(12) energy (kJ)                                   6.0919     6.0900  ok
+OP-B ReAct(12) prefill share (%)                            22.5629    22.6500  ok
+OP-C ReAct(12) energy (kJ)                                   4.1778     4.1800  ok
+OP-D ReAct(12) energy (kJ)                                   4.1427     4.1400  ok
+OP-A Reflexion(24) energy (kJ)                               9.4889     9.4900  ok
+OP-B Reflexion(24) energy (kJ)                              16.4256    16.4300  ok
+largest integer B at which C2+C5 still exceed decode         4.0000     4.0000  ok
+OP-A ReAct(12) idle share at B=1 (%)                        58.1352    58.1400  ok
+OP-A ReAct(12) decode share at B=1 (%)                      15.7066    15.7100  ok
+OP-A->OP-C saving, total (%)                                 8.0077     8.0100  ok
+  attributable to occupancy (pp)                             8.7808     8.7800  ok
+  attributable to the offload mechanism (pp)                -0.7731    -0.8200  ok
+growth exponent OP-A                                         1.0591     1.0600  ok
+growth exponent OP-B                                         1.4013     1.4000  ok
+growth exponent OP-C                                         1.0640     1.0600  ok
+growth exponent OP-D                                         1.0646     1.0600  ok
+OP-B prefill share at S=40 (%)                              36.7103    36.7000  ok
+OP-A prefill share at S=40 (%)                              11.5543    11.6000  ok
+speculative decoding energy ratio (1+kc)/a                   0.7000     0.7000  ok
+release by offloading state (%)                              8.0077     8.0100  ok
+release by evicting state (%)                              -34.1409   -34.1000  ok
+sum of individual savings (%)                              115.4793   115.5000  ok
+independent-multiplicative null (%)                         75.6421    75.6000  ok
+delivered cumulative saving (%)                             57.2325    57.2000  ok
+cumulative saving, evicting variant (%)                     38.3267    38.3000  ok
+tau at which offload loses to evict (J/MB)                   0.5570     0.5600  ok
+MC p5 (kJ)                                                  32.4561    32.5000  ok
+MC p95 (kJ)                                                239.9337   239.9000  ok
+MC p95/p5, all twelve                                        7.3926     7.3900  ok
+interval from model scale alone                              6.1210     6.1200  ok
+interval from concurrency alone                              2.3625     2.3600  ok
+interval from the four unanchored alone                      1.5909     1.5900  ok
+headline holds in x% of declared (pi,t) box, OP-A, log-t       8.6806     8.7000  ok
+headline holds in x% of declared (pi,t) box, OP-A, linear-t      19.7917    19.7900  ok
+headline holds in x% of declared box, OP-B                   0.0000     0.0000  ok
+headline holds in x% of declared box, OP-C                   0.0000     0.0000  ok
+break-even multiple, ReAct(12) at OP-A                      12.1343    12.1300  ok
+break-even multiple, Reflexion(24) at OP-A                  25.3535    25.3500  ok
+single-turn success below which ReAct(12) wins (%)           1.1875     1.1900  ok
+single-turn success below which Reflexion(24) wins (%)       0.5684     0.5700  ok
+ReAct(12) at OP-A, phi=1 (kJ)                                5.4753     5.4800  ok
+prefill share at phi=1 (%)                                  15.0661    15.1000  ok
+single-turn plausibility estimate (Wh)                       0.0988     0.0988  ok
+ratio to the production median                               2.4293     2.4300  ok
+multi-agent (2x3) multiple of a single turn                 12.2803    12.2800  ok
+multi-agent grid span, low                                   8.2200     8.2200  ok
+multi-agent grid span, high                                 34.8100    34.8100  ok
+multi-agent grid points within 25% of the measured 6.36x       0.0000     0.0000  ok
+measured idle power, Tesla T4 (W)                           27.0992    27.1000  ok
+measured idle, fraction of T4 TDP                            0.3871     0.3870  ok
+idle transferred to the H200 reference (W)                 270.9921   271.0000  ok
+measured fit run2, intercept F (J)                         136.8513   136.8500  ok
+measured fit run2, slope m (J/token)                         3.1999     3.1999  ok
+measured fit run2, R2                                        0.9994     0.9994  ok
+measured fit run3, intercept F (J)                         140.9407   140.9400  ok
+measured fit run3, slope m (J/token)                         3.1962     3.1962  ok
+measured fit run3, R2                                        0.9998     0.9998  ok
+pilot/campaign intercept ratio (ACROSS a precision change)       2.4114     2.4110  ok
+pilot/campaign slope ratio (ACROSS a precision change)       1.0273     1.0270  ok
+pilot and campaigns share a precision configuration (1=yes)       0.0000     0.0000  ok
+pilot's own held-out 256-token error (%)                     0.3000     0.3000  ok
+pilot predictor implies this long for 64 tokens (s)          8.1443     8.1400  ok
+measured duration for 64 tokens (s)                          5.3025     5.3000  ok
+campaign R3 run-level error vs pilot predictor (%)          30.2489    30.2500  ok
+campaign R4 run-level error vs pilot predictor (%)          29.4217    29.4200  ok
+campaigns recomputed from raw data in this package           2.0000     2.0000  ok
+campaigns reported from the log only (R1, R2)                2.0000     2.0000  ok
+telemetry interval, declared (s)                             0.2000     0.2000  ok
+telemetry interval, observed median (s)                      0.2473     0.2470  ok
+T4 config: ReAct(12) at OP-A (kJ)                           19.8887    19.8900  ok
+T4 config: decode share (%)                                 48.2391    48.2000  ok
+T4 config: idle share (%)                                    3.2701     3.2700  ok
+T4 config: agent-specific C2+C5 (%)                          6.5155     6.5000  ok
+T4 config: growth exponent OP-A                              1.0277     1.0280  ok
+T4 config: growth exponent OP-B                              1.2292     1.2290  ok
+regime boundary B*, reference configuration                  4.0000     4.0000  ok
+regime boundary B*, measured T4 configuration                0.0000     0.0000  ok
+idle power needed at B=16 for agent sources to lead (W)     958.4995   958.0000  ok
+  as a multiple of an H200 TDP                               1.3693     1.3700  ok
+--------------------------------------------------------------------------------------------
+95/95 checks reproduce the manuscript
+Matplotlib is building the font cache; this may take a moment.

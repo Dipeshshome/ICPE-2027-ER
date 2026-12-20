@@ -1,0 +1,9 @@
+pattern,steps,branches,agents,decode_per_step,tool_tokens_per_step,tool_calls_per_step,stalls,status,note
+Single turn,1,1,1,300,0,0.0,0,ASSUMED,Reference baseline for every energy multiplier.
+Chain of thought,1,1,1,900,0,0.0,0,ASSUMED,Longer single response; no tool use.
+Extended thinking,1,1,1,1332,0,0.0,0,ASSUMED,"900 x 1.48, the midpoint of the measured 21-75% token increase for extended-thinking mode (AG-01)."
+Self-consistency 8,1,8,1,900,0,0.0,0,ASSUMED,Eight parallel samples of the chain-of-thought pattern sharing one prefix.
+Multi-agent (2x3),3,1,2,400,300,1.0,1,ASSUMED,"Two workers over three rounds plus a coordinator. Worker and round counts are free structural parameters selected to match a measured multiplier -- see the grid search in reproduce.py."
+ReAct loop (12),12,1,1,250,700,1.0,1,ASSUMED,"The headline pattern. decode_per_step and tool_tokens_per_step set the decode and prefill denominators of the component split; the headline ordering is sensitive to the former."
+Reflexion (24),24,1,1,250,700,1.0,1,ASSUMED,As the ReAct loop with twice the steps.
+Single-agent (1x3),3,1,1,400,300,1.0,1,ASSUMED,"Non-multi-agent baseline for the multi-agent energy multiplier in the plausibility check."
